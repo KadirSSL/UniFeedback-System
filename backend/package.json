@@ -1,0 +1,33 @@
+{
+  "name": "unifeedback-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "UniFeedback REST API (NestJS + PostgreSQL)",
+  "scripts": {
+    "build": "nest build",
+    "start": "nest start",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main",
+    "db:kur": "node scripts/db-kur.mjs"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.2.15",
+    "@nestjs/config": "^4.0.4",
+    "@nestjs/core": "^11.2.15",
+    "@nestjs/jwt": "^11.0.2",
+    "@nestjs/platform-express": "^11.2.15",
+    "@nestjs/typeorm": "^11.0.3",
+    "bcryptjs": "^3.0.3",
+    "pg": "^8.23.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "typeorm": "^0.3.31"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.24",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "typescript": "5.8"
+  }
+}
