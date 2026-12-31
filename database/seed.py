@@ -110,7 +110,7 @@ OGR = [  # anahtar, ad, soyad, sınıf, no, topluluklar
 sinif_program = {k: p for k, p, _, _ in SINIFLAR}
 tr_ascii = str.maketrans('çğıöşüÇĞİÖŞÜ', 'cgiosuCGIOSU')
 for key, ad, soyad, sinif, no, top in OGR:
-    email = f"{ad}.{soyad}".lower().translate(tr_ascii) + '@ogr.bingol.edu.tr'
+    email = f"{ad}.{soyad}".translate(tr_ascii).lower() + '@ogr.bingol.edu.tr'
     kisi(key, ad, soyad, 'ogrenci', email, no=no, program=sinif_program[sinif], sinif=sinif, topluluk=top)
 
 AKA = [  # anahtar, unvan, ad, soyad, bölüm, e-posta kullanıcı adı
